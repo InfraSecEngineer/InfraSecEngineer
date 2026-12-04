@@ -45,3 +45,10 @@ Projects will be added here as they are implemented, tested, and documented.
 Career Objective
 
 To become a Network Infrastructure Security Engineer capable of protecting and managing secure enterprise network environments.
+---
+
+## Other Technical Projects
+
+Explore my other technical and academic work:
+
+[CyberTechPortfolio](https://github.com/InfraSecEngineer/CyberTechPortfolio)
