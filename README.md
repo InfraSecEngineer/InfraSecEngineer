@@ -1,16 +1,47 @@
-## Hi there 👋
+InfraSecEngineer
 
-<!--
-**InfraSecEngineer/InfraSecEngineer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network Infrastructure Security Engineering
 
-Here are some ideas to get you started:
+Cybersecurity Student | Aspiring Network Infrastructure Security Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my professional portfolio.
+
+My goal is to develop practical expertise in designing, implementing, securing, and monitoring enterprise network infrastructures.
+
+Technical Domains
+
+01. Network Engineering
+
+Networking Fundamentals, Routing & Switching, VLANs, ACLs, Network Segmentation.
+
+02. Firewall Security
+
+Cisco ASA, FortiGate NGFW, Firewall Policies, NAT, VPN, DMZ Security.
+
+03. Intrusion Detection & Prevention
+
+IDS/IPS, Snort, Network Traffic Analysis, Intrusion Detection.
+
+04. Network & Security Monitoring
+
+Wireshark, Wazuh, Traffic Analysis, Security Event Monitoring.
+
+05. Systems & Server Security
+
+Windows Server Security, Linux Hardening, User and Permission Management.
+
+06. Enterprise Infrastructure Security
+
+Secure Network Architecture, Enterprise Network Protection, Infrastructure Security Integration.
+
+Tools & Technologies
+
+Cisco ASA | FortiGate | Wireshark | Snort | Wazuh | VMware | VirtualBox | Linux | Windows Server
+
+Practical Projects
+
+Projects will be added here as they are implemented, tested, and documented.
+
+Career Objective
+
+To become a Network Infrastructure Security Engineer capable of protecting and managing secure enterprise network environments.
